@@ -25,5 +25,15 @@ teknofest-fighter-uav-tracking/
 ├── requirements.txt     # Python dependencies
 ├── README.md            # Project documentation
 ├── .gitignore           # Git ignore rules
-└── dogfight.mp4         # Input test video
+└── dogfight.mp4         # Input test video (not included in repo; see link below)
+```
+
+---
+
+## Test Video (`dogfight.mp4`)
+
+Due to GitHub file size limits, `dogfight.mp4` is hosted on Google Drive. Download it and place it in the project root directory before running `main.py`:
+
+* **Download `dogfight.mp4`:** [Google Drive](https://drive.google.com/file/d/1ZQkdUcZsISD97XtEhunB8av5yFV5jVHw/view?usp=sharing)
+
 
